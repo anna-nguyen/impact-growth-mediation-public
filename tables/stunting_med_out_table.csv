@@ -1,0 +1,28 @@
+strat,mediator_formatted_label,mediator_age,Birth,1-3 months,4-6 months,7-9 months,10-12 months
+Overall,Any uncomplicated malaria during pregnancy,All,"0.84 (0.59, 1.21)","0.81 (0.50, 1.33)","0.61 (0.19, 1.94)","1.44 (0.27, 7.74)",NA
+Overall,Any parasitemia during pregnancy,All,"1.03 (0.76, 1.41)","1.21 (0.76, 1.93)","0.79 (0.39, 1.61)","1.37 (0.28, 6.72)","3.09 (0.53, 18.17)"
+Overall,Any placental malaria,All,"0.98 (0.77, 1.24)","0.94 (0.67, 1.34)","1.69 (0.94, 3.02)","1.40 (0.49, 3.99)","*5.21 (2.14, 12.71)"
+Overall,Past placental malaria,All,"0.98 (0.77, 1.24)","0.96 (0.67, 1.36)","1.74 (0.97, 3.13)","1.47 (0.51, 4.23)","*5.22 (2.15, 12.67)"
+Overall,Active placental malaria,All,"1.06 (0.66, 1.71)","0.64 (0.26, 1.57)","0.83 (0.20, 3.43)",NA,"4.66 (0.94, 23.07)"
+Overall,High-grade past placental malaria,All,"1.02 (0.60, 1.76)","1.33 (0.70, 2.50)",NA,"2.71 (0.09, 83.33)","1.57 (0.02, 140.47)"
+Overall,Any anemia during pregnancy,All,"0.84 (0.68, 1.03)","0.91 (0.67, 1.25)","0.81 (0.44, 1.49)","2.35 (0.78, 7.12)","0.81 (0.31, 2.11)"
+Overall,Metronidazole use during pregnancy,All,"0.83 (0.67, 1.03)","0.78 (0.55, 1.09)","0.69 (0.37, 1.30)","1.01 (0.40, 2.56)","1.07 (0.33, 3.40)"
+Overall,Below median gestational weight gain per week,All,"1.16 (0.94, 1.42)","1.05 (0.75, 1.46)","1.62 (0.86, 3.04)","1.19 (0.52, 2.73)","1.55 (0.57, 4.22)"
+Overall,Preterm birth,All,"*1.83 (1.31, 2.56)","*2.69 (1.82, 3.99)",NA,NA,NA
+Overall,Low birth weight,All,"*2.05 (1.58, 2.68)","*2.56 (1.72, 3.81)",NA,NA,NA
+Overall,Small for gestational age,All,"*1.59 (1.29, 1.95)","*1.78 (1.27, 2.51)","1.54 (0.74, 3.22)","0.80 (0.20, 3.11)","0.58 (0.09, 3.72)"
+Overall,Child uncomplicated malaria,1-3 months,NA,NA,"1.08 (0.38, 3.07)","1.52 (0.42, 5.57)","0.67 (0.13, 3.30)"
+Overall,Child uncomplicated malaria,4-6 months,NA,NA,NA,"0.37 (0.05, 2.53)","0.38 (0.04, 3.50)"
+Overall,Child any parasitemia,1-3 months,NA,NA,"1.23 (0.61, 2.46)","1.59 (0.58, 4.33)","0.45 (0.16, 1.28)"
+Overall,Child any parasitemia,4-6 months,NA,NA,NA,"1.82 (0.52, 6.38)","0.98 (0.30, 3.19)"
+Overall,Child any parasitemia,7-9 months,NA,NA,NA,NA,"1.06 (0.41, 2.73)"
+Overall,Child anemia,2 months,NA,NA,"1.33 (0.65, 2.73)","*18.27 (3.80, 87.94)","9.15 (0.65, 128.99)"
+Overall,Child anemia,6 months,NA,NA,NA,"0.99 (0.21, 4.53)","4.15 (0.33, 51.72)"
+Overall,Child antimalarial use,1-3 months,NA,NA,"1.33 (0.52, 3.41)","1.50 (0.40, 5.61)","0.82 (0.17, 3.94)"
+Overall,Child antimalarial use,4-6 months,NA,NA,NA,"0.35 (0.05, 2.48)","0.36 (0.04, 3.30)"
+Overall,Child antibacterial use,1-3 months,NA,NA,"0.92 (0.51, 1.65)","1.95 (0.69, 5.56)","1.02 (0.44, 2.37)"
+Overall,Child antibacterial use,4-6 months,NA,NA,NA,"2.88 (0.56, 14.71)","0.64 (0.26, 1.56)"
+Overall,Child antibacterial use,7-9 months,NA,NA,NA,NA,"4.07 (0.87, 19.11)"
+Overall,Child beta-lactam use,1-3 months,NA,NA,"0.99 (0.55, 1.79)","2.26 (0.76, 6.68)","1.08 (0.46, 2.53)"
+Overall,Child beta-lactam use,4-6 months,NA,NA,NA,"2.33 (0.63, 8.64)","0.53 (0.22, 1.28)"
+Overall,Child beta-lactam use,7-9 months,NA,NA,NA,NA,"4.27 (0.92, 19.73)"

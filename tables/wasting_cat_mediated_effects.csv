@@ -1,0 +1,48 @@
+outcome,mediator_formatted_label,age,DP+SP vs SP,DP+SP vs DP,DP vs SP
+wasted_onset,Any uncomplicated malaria during pregnancy,7-9 months,"-0.00 (-0.90, 0.90)",NA,NA
+wasted_onset,Any uncomplicated malaria during pregnancy,10-12 months,NA,NA,"*0.21 (0.00, 0.42)"
+wasted_onset,Any parasitemia during pregnancy,1-3 months,"-0.16 (-2.63, 2.30)",NA,"-0.04 (-1.93, 1.84)"
+wasted_onset,Any parasitemia during pregnancy,7-9 months,"0.15 (-1.76, 2.07)",NA,NA
+wasted_onset,Any placental malaria,1-3 months,NA,"*0.58 (0.08, 1.08)","-0.50 (-1.15, 0.16)"
+wasted_onset,Any placental malaria,4-6 months,NA,"0.09 (-0.94, 1.13)",NA
+wasted_onset,Any placental malaria,10-12 months,NA,NA,"0.01 (-0.79, 0.80)"
+wasted_onset,Past placental malaria,1-3 months,NA,"0.62 (-0.01, 1.24)","*-0.84 (-1.32, -0.36)"
+wasted_onset,Past placental malaria,4-6 months,NA,"0.57 (-0.07, 1.22)",NA
+wasted_onset,Past placental malaria,10-12 months,NA,NA,"0.11 (-0.11, 0.33)"
+wasted_onset,Active placental malaria,1-3 months,NA,NA,"0.52 (-0.02, 1.05)"
+wasted_onset,Active placental malaria,10-12 months,NA,NA,"*-0.46 (-0.87, -0.05)"
+wasted_onset,High-grade past placental malaria,4-6 months,"1.65 (-0.57, 3.88)",NA,NA
+wasted_onset,High-grade past placental malaria,7-9 months,"1.04 (-2.13, 4.20)",NA,"-0.91 (-5.28, 3.45)"
+wasted_onset,High-grade past placental malaria,10-12 months,"1.49 (-1.72, 4.70)",NA,"0.13 (-3.32, 3.57)"
+wasted_onset,Any anemia during pregnancy,4-6 months,NA,"0.20 (-0.17, 0.56)","0.05 (-0.39, 0.48)"
+wasted_onset,Any anemia during pregnancy,10-12 months,NA,"-0.01 (-0.30, 0.28)","-0.39 (-1.87, 1.08)"
+wasted_onset,Metronidazole use during pregnancy,4-6 months,NA,NA,"0.19 (-1.19, 1.58)"
+wasted_onset,Metronidazole use during pregnancy,7-9 months,"0.64 (-0.34, 1.61)",NA,NA
+wasted_onset,Metronidazole use during pregnancy,10-12 months,NA,NA,"-0.09 (-1.49, 1.31)"
+wasted_onset,Below median gestational weight gain per week,4-6 months,NA,"0.08 (-0.26, 0.43)",NA
+wasted_onset,Below median gestational weight gain per week,7-9 months,"*0.13 (0.03, 0.24)",NA,"-0.47 (-1.96, 1.02)"
+wasted_onset,Below median gestational weight gain per week,10-12 months,NA,"0.34 (-0.08, 0.76)","-0.16 (-0.59, 0.27)"
+wasted_onset,Preterm birth,1-3 months,NA,"0.23 (-0.62, 1.08)",NA
+wasted_onset,Preterm birth,4-6 months,NA,"0.63 (-0.46, 1.73)",NA
+wasted_onset,Preterm birth,10-12 months,NA,"-0.07 (-0.51, 0.36)",NA
+wasted_onset,Low birth weight,1-3 months,NA,"0.48 (-1.76, 2.72)",NA
+wasted_onset,Low birth weight,4-6 months,NA,"*0.15 (0.04, 0.26)",NA
+wasted_onset,Low birth weight,7-9 months,"-0.30 (-1.03, 0.44)",NA,"-0.04 (-3.13, 3.04)"
+wasted_onset,Low birth weight,10-12 months,NA,"-0.00 (-0.32, 0.31)",NA
+wasted_onset,Small for gestational age,1-3 months,NA,"0.00 (-2.71, 2.71)","1.73 (-1.36, 4.82)"
+wasted_onset,Small for gestational age,4-6 months,"0.24 (-0.08, 0.55)","-0.13 (-1.22, 0.96)",NA
+wasted_onset,Small for gestational age,7-9 months,NA,NA,"0.37 (-1.25, 1.98)"
+wasted_onset,Small for gestational age,10-12 months,NA,"0.03 (-1.21, 1.27)",NA
+wasted_onset,Child uncomplicated malaria (1-3 months),4-6 months,NA,"0.16 (-0.31, 0.63)",NA
+wasted_onset,Child uncomplicated malaria (1-3 months),7-9 months,NA,"-0.17 (-2.53, 2.19)","*0.31 (0.03, 0.60)"
+wasted_onset,Child uncomplicated malaria (1-3 months),10-12 months,NA,"0.15 (-0.38, 0.68)","0.25 (-0.16, 0.66)"
+wasted_onset,Child uncomplicated malaria (7-9 months),10-12 months,NA,NA,"-0.13 (-0.49, 0.22)"
+wasted_onset,Child any parasitemia (1-3 months),7-9 months,NA,NA,"0.12 (-0.18, 0.42)"
+wasted_onset,Child any parasitemia (1-3 months),10-12 months,NA,NA,"0.10 (-0.26, 0.45)"
+wasted_onset,Child any parasitemia (4-6 months),7-9 months,NA,"0.20 (-2.24, 2.63)",NA
+wasted_onset,Child any parasitemia (4-6 months),10-12 months,"0.06 (-1.77, 1.90)","0.10 (-1.37, 1.56)",NA
+wasted_onset,Child any parasitemia (7-9 months),10-12 months,NA,NA,"-0.14 (-0.45, 0.18)"
+wasted_onset,Child anemia (6 months),7-9 months,"-0.13 (-0.29, 0.04)",NA,NA
+wasted_onset,Child anemia (6 months),10-12 months,"0.24 (-2.02, 2.51)",NA,NA
+wasted_onset,Child antimalarial use (4-6 months),7-9 months,"0.00 (-2.04, 2.05)",NA,NA
+wasted_onset,Child antimalarial use (7-9 months),10-12 months,NA,"0.05 (-1.01, 1.11)","-0.20 (-0.97, 0.57)"

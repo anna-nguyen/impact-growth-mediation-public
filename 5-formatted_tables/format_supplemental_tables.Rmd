@@ -1,0 +1,370 @@
+---
+title: "Supplemental Tables"
+output:
+  word_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(knitr)
+library(flextable)
+library(tidyverse)
+library(here)
+```
+
+## Table S1
+
+```{r}
+tables1 = read_csv(here("tables", "DPSPvsIMPACT_table1_comparison.csv")) %>% 
+  mutate(across(starts_with("p_"), ~ if_else(is.na(.), "---", as.character(.))))
+
+tables1 %>% 
+  flextable() %>% 
+  merge_v(j = ~ variable + p_SP + p_DP + `p_DP+SP`) %>% 
+  merge_h_range(i =  ~ is.na(value), 
+                j1 = "variable", j2 = "value") %>% 
+  width(width = 1) %>% 
+  delete_part(part = "header") %>%
+  add_body_row(
+    values = c("", "", rep(c("Trial", "Follow-Up", "P-Value"), 3)),
+    top = TRUE
+  ) %>%
+  hline_top(part = "body") %>% 
+  add_header_row(
+    values = c("Variable", "SP", "DP", "DP+SP"),
+    colwidths = c(2, 3, 3, 3)) %>% 
+  border_inner() %>% 
+  border_outer() 
+
+```
+
+\newpage
+## Table S2
+
+```{r}
+tables2 = read_csv(here("tables", "wlz_total_effect_tbl.csv")) %>% 
+  select(-outcome) %>% 
+  mutate(strat_by = case_when(strat_level == "Overall" ~ "Overall", 
+                              str_detect(strat_level, "gravida") ~ "Stratified by Gravidity", 
+                              T ~ "Stratified by Child Sex"))
+tables2 %>% 
+  as_grouped_data(groups = c("strat_by")) %>% 
+  as_flextable() %>% 
+  merge_v(j = ~ strat_level) %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    strat = "",
+    age_groups = "") %>% 
+  add_header_row(
+    values = c("", "Age Groups", "Mean (SD)", "Mean Difference (95% CI)"),
+    colwidths = c(1, 1, 3, 3))
+```
+
+\newpage
+## Table S3
+
+```{r}
+tables3 = read_csv(here("results", "wasting_cat_tr_out_effects_table.csv")) %>% 
+  mutate(strat_by = case_when(strat == "Overall" ~ "Overall", 
+                              str_detect(strat, "gravida") ~ "Stratified by Gravidity", 
+                              T ~ "Stratified by Child Sex"), 
+         across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .)))  %>% 
+  select(strat, age_groups, `DP+SP`, `DP`, `SP`, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`, everything())
+
+tables3 %>% 
+  as_grouped_data(groups = c("strat_by")) %>% 
+  as_flextable() %>% 
+  merge_v(j = ~ strat) %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    strat = "",
+    age_groups = "") %>% 
+  add_header_row(
+    values = c("", "Age Groups", "Number of Cases (%)", "Risk Ratio (95% CI)"),
+    colwidths = c(1, 1, 3, 3))
+```
+
+\newpage
+# Table S4
+
+```{r}
+tables4 = read_csv(here("tables", "laz_total_effect_tbl.csv")) %>% 
+  select(-outcome) %>% 
+  mutate(strat_by = case_when(strat_level == "Overall" ~ "Overall", 
+                              str_detect(strat_level, "gravida") ~ "Stratified by Gravidity", 
+                              T ~ "Stratified by Child Sex"))
+tables4 %>% 
+  as_grouped_data(groups = c("strat_by")) %>% 
+  as_flextable() %>% 
+  merge_v(j = ~ strat_level) %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    strat_level = "",
+    age = "") %>% 
+  add_header_row(
+    values = c("", "Age Groups", "Mean (SD)", "Mean Difference (95% CI)"),
+    colwidths = c(1, 1, 3, 3))
+```
+
+\newpage
+## Table S5
+
+```{r}
+tables5 = read_csv(here("results", "stunting_cat_tr_out_effects_table.csv")) %>% 
+  mutate(strat_by = case_when(strat == "Overall" ~ "Overall", 
+                              str_detect(strat, "gravida") ~ "Stratified by Gravidity", 
+                              T ~ "Stratified by Child Sex"), 
+         across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(strat, age_groups, `DP+SP`, `DP`, `SP`, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`, everything())
+
+tables5 %>% 
+  as_grouped_data(groups = c("strat_by")) %>% 
+  as_flextable() %>% 
+  merge_v(j = ~ strat) %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    strat = "",
+    age_groups = "") %>% 
+  add_header_row(
+    values = c("", "Age Groups", "Number of Cases (SD)", "Risk Ratio (95% CI)"),
+    colwidths = c(1, 1, 3, 3)
+  )
+```
+
+\newpage
+## Table S6
+
+```{r}
+tables6 = read_csv(here("tables", "tr_med_effects_table.csv")) %>% 
+  mutate(strat_by = case_when(strat == "Overall" ~ "Overall", 
+                              str_detect(strat, "gravida") ~ "Stratified by Gravidity", 
+                              T ~ "Stratified by Child Sex"), 
+         across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(strat, mediator_label, mediator_age, `DP+SP`, `DP`, `SP`, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`, everything())
+
+tables6 %>% 
+  select(-strat_by) %>% 
+  flextable() %>% 
+  merge_v(j = ~ strat + mediator_label) %>% 
+  merge_h_range(i =  ~ is.na(mediator_age), 
+                j1 = "mediator_label", j2 = "mediator_age") %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  add_header_row(
+    values = c("", "Mediator", "Mediator Age", "Number of Cases (SD)", "Risk Ratio (95% CI)"),
+    colwidths = c(1, 1, 1, 3, 3)
+  )
+```
+
+\newpage
+## Table S7
+
+```{r}
+tables7 = read_csv(here("tables", "wlz_med_out_table.csv")) %>% 
+  mutate(across(c("1-3 months", "4-6 months", "7-9 months", "10-12 months"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(strat, mediator_formatted_label, mediator_age, everything()) %>% 
+  mutate(strat = factor(strat, levels = c("Overall", "Primigravida", "Multigravida", "Female", "Male"))) %>% 
+  arrange(strat)
+
+tables7 %>% 
+  flextable() %>% 
+  merge_v(j = ~ strat + mediator_formatted_label) %>% 
+  merge_h_range(i =  ~mediator_age == "All", 
+                j1 = "mediator_formatted_label", j2 = "mediator_age") %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  add_header_row(
+    values = c("", "Mediator", "Mediator Age", "Mean difference in WLZ (95% CI)"),
+    colwidths = c(1, 1, 1, 4)
+  )
+```
+
+\newpage
+## Table S8
+
+```{r}
+tables8 = read_csv(here("tables", "wasting_med_out_table.csv")) %>% 
+  mutate(across(c("Birth", "1-3 months", "4-6 months", "7-9 months", "10-12 months"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(mediator_formatted_label, mediator_age, everything()) %>% 
+  select(-strat)
+
+tables8 %>% 
+  flextable() %>% 
+  merge_v(j = ~ mediator_formatted_label) %>% 
+  merge_h_range(i =  ~mediator_age == "All", 
+                j1 = "mediator_formatted_label", j2 = "mediator_age") %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  add_header_row(
+    values = c("Mediator", "Mediator Age", "Risk Ratio for Wasting Onset (95% CI)"),
+    colwidths = c(1, 1, 5)
+  )
+```
+
+\newpage
+## Table S9
+
+```{r}
+tables9 = read_csv(here("tables", "laz_med_out_table.csv")) %>% 
+  mutate(across(c("1-3 months", "4-6 months", "7-9 months", "10-12 months"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(strat, mediator_formatted_label, mediator_age, everything())  %>% 
+  mutate(strat = factor(strat, levels = c("Overall", "Primigravida", "Multigravida", "Female", "Male"))) %>% 
+  arrange(strat)
+
+tables9 %>% 
+  flextable() %>% 
+  merge_v(j = ~ strat + mediator_formatted_label) %>% 
+  merge_h_range(i =  ~mediator_age == "All", 
+                j1 = "mediator_formatted_label", j2 = "mediator_age") %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  add_header_row(
+    values = c("", "Mediator", "Mediator Age", "Mean difference in LAZ (95% CI)"),
+    colwidths = c(1, 1, 1, 4)
+  )
+```
+
+\newpage
+## Table S10
+
+```{r}
+tables10 = read_csv(here("tables", "stunting_med_out_table.csv")) %>% 
+  filter(!(is.na(`Birth`) & is.na(`1-3 months`) & is.na(`4-6 months`))) %>% 
+  mutate(across(c("Birth", "1-3 months", "4-6 months"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(mediator_formatted_label, mediator_age, everything()) %>% 
+  select(-`7-9 months`, -`10-12 months`, -strat)
+
+tables10 %>% 
+  flextable() %>% 
+  merge_v(j = ~ mediator_formatted_label) %>% 
+  merge_h_range(i =  ~mediator_age == "All", 
+                j1 = "mediator_formatted_label", j2 = "mediator_age") %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  add_header_row(
+    values = c("Mediator", "Mediator Age", "Risk Ratio for First-Time Stunting (95% CI)"),
+    colwidths = c(1, 1, 3)
+  )
+```
+
+\newpage
+## Table S11
+
+```{r}
+tables11 = read_csv(here("tables", "wlz_cont_mediated_effects.csv")) %>% 
+  mutate(strat_by = case_when(strat == "Overall" ~ "Overall", 
+                            str_detect(strat, "gravida") ~ "Stratified by Gravidity", 
+                            T ~ "Stratified by Child Sex"), 
+       across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(strat, mediator_formatted_label, mediator_group, age, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`) 
+
+tables11 %>% 
+  flextable() %>% 
+  merge_v(j = ~ strat + mediator_formatted_label) %>% 
+  merge_h_range(i =  ~ is.na(mediator_group), 
+                j1 = "mediator_formatted_label", j2 = "mediator_group") %>%   
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    strat = "",
+    mediator_formatted_label = "", 
+    age = "") %>% 
+  add_header_row(
+    values = c("", "Mediator", "Composite Mediators", "Outcome Measurement Age", "Interventional Indirect Effect (95% CI)"),
+    colwidths = c(1, 1, 1, 1, 3)
+  )
+```
+
+\newpage
+# Table S12
+
+```{r}
+tables12 = read_csv(here("tables", "wasting_cat_mediated_effects.csv")) %>% 
+  mutate(across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(mediator_formatted_label, age, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`) 
+
+tables12 %>% 
+  flextable() %>% 
+  merge_v(j = ~ mediator_formatted_label) %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    mediator_formatted_label = "", 
+    age = "") %>% 
+  add_header_row(
+    values = c("Mediator", "Outcome Measurement Age", "Intervention Indirect Effect, Difference in Incidence Percentage Points (95% CI)"),
+    colwidths = c(1, 1, 3)
+  )
+```
+
+\newpage
+## Table S13
+
+```{r}
+tables13 = read_csv(here("tables", "laz_cont_mediated_effects.csv")) %>% 
+  mutate(strat_by = case_when(strat == "Overall" ~ "Overall", 
+                            str_detect(strat, "gravida") ~ "Stratified by Gravidity", 
+                            T ~ "Stratified by Child Sex"), 
+       across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(strat, mediator_formatted_label, mediator_group, age, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`) 
+
+tables13 %>% 
+  #as_grouped_data(groups = c("strat_by")) %>% 
+  flextable() %>% 
+  merge_v(j = ~ strat + mediator_formatted_label) %>% 
+  merge_h_range(i =  ~ is.na(mediator_group), 
+              j1 = "mediator_formatted_label", j2 = "mediator_group") %>%   
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    strat = "",
+    mediator_formatted_label = "", 
+    age = "") %>% 
+  add_header_row(
+    values = c("", "Mediator", "Composite Mediators", "Outcome Measurement Age", "Interventional Indirect Effect (95% CI)"),
+    colwidths = c(1, 1, 1, 1, 3)
+  )
+```
+
+\newpage
+# Table S14
+
+```{r}
+tables14 = read_csv(here("tables", "stunting_cat_mediated_effects.csv")) %>% 
+  mutate(across(c("DP vs SP", "DP+SP vs SP", "DP+SP vs DP"), ~ if_else(is.na(.), "---", .))) %>% 
+  select(mediator_formatted_label, age, `DP+SP vs SP`, `DP+SP vs DP`, `DP vs SP`) 
+
+tables14 %>% 
+  flextable() %>% 
+  merge_v(j = ~ mediator_formatted_label) %>% 
+  width(width = 1) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  set_header_labels(
+    mediator_formatted_label = "", 
+    age = "") %>% 
+  add_header_row(
+    values = c("Mediator", "Outcome Measurement Age", "Intervention Indirect Effect, Difference in Incidence Percentage Points (95% CI)"),
+    colwidths = c(1, 1, 3)
+  )
+```
+
+
+
+

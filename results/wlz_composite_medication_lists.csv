@@ -1,0 +1,48 @@
+out,contrast,group,age,med_list
+wlz,DP vs SP,Overall,1-3 months,"Active placental malaria, Small for gestational age"
+wlz,DP vs SP,Overall,4-6 months,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP vs SP,Overall,7-9 months,Small for gestational age
+wlz,DP vs SP,Overall,10-12 months,Small for gestational age
+wlz,DP vs SP,Female,10-12 months,Child antimalarial use (7-9 months)
+wlz,DP vs SP,Male,4-6 months,"Child antimalarial use (1-3 months), Any placental malaria, Past placental malaria"
+wlz,DP vs SP,Male,7-9 months,Small for gestational age
+wlz,DP vs SP,Primigravida,1-3 months,"Any placental malaria, Past placental malaria"
+wlz,DP vs SP,Primigravida,4-6 months,"Child beta-lactam use (1-3 months), Child antibacterial use (1-3 months)"
+wlz,DP vs SP,Primigravida,7-9 months,Below median gestational weight gain per week
+wlz,DP vs SP,Primigravida,10-12 months,"Child beta-lactam use (7-9 months), Any uncomplicated malaria during pregnancy, Below median gestational weight gain per week"
+wlz,DP vs SP,Multigravida,4-6 months,Any anemia during pregnancy
+wlz,DP vs SP,Multigravida,7-9 months,Small for gestational age
+wlz,DP vs SP,Multigravida,10-12 months,Small for gestational age
+wlz,DP+SP vs DP,Overall,1-3 months,Small for gestational age
+wlz,DP+SP vs DP,Overall,4-6 months,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP+SP vs DP,Overall,7-9 months,"Child antibacterial use (1-3 months), Small for gestational age"
+wlz,DP+SP vs DP,Overall,10-12 months,"Child beta-lactam use (1-3 months), Small for gestational age"
+wlz,DP+SP vs DP,Female,1-3 months,Small for gestational age
+wlz,DP+SP vs DP,Female,7-9 months,Small for gestational age
+wlz,DP+SP vs DP,Female,10-12 months,"Child antimalarial use (7-9 months), Small for gestational age"
+wlz,DP+SP vs DP,Male,1-3 months,Metronidazole use during pregnancy
+wlz,DP+SP vs DP,Male,4-6 months,"Any placental malaria, Past placental malaria"
+wlz,DP+SP vs DP,Male,7-9 months,Small for gestational age
+wlz,DP+SP vs DP,Male,10-12 months,Metronidazole use during pregnancy
+wlz,DP+SP vs DP,Primigravida,4-6 months,"Child beta-lactam use (1-3 months), Child antibacterial use (1-3 months)"
+wlz,DP+SP vs DP,Primigravida,7-9 months,Below median gestational weight gain per week
+wlz,DP+SP vs DP,Primigravida,10-12 months,Below median gestational weight gain per week
+wlz,DP+SP vs DP,Multigravida,4-6 months,Any anemia during pregnancy
+wlz,DP+SP vs DP,Multigravida,7-9 months,Small for gestational age
+wlz,DP+SP vs DP,Multigravida,10-12 months,Small for gestational age
+wlz,DP+SP vs SP,Overall,1-3 months,"Active placental malaria, Small for gestational age"
+wlz,DP+SP vs SP,Overall,4-6 months,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP+SP vs SP,Overall,7-9 months,Small for gestational age
+wlz,DP+SP vs SP,Overall,10-12 months,Small for gestational age
+wlz,DP+SP vs SP,Female,1-3 months,Small for gestational age
+wlz,DP+SP vs SP,Female,7-9 months,Small for gestational age
+wlz,DP+SP vs SP,Female,10-12 months,Small for gestational age
+wlz,DP+SP vs SP,Male,1-3 months,Metronidazole use during pregnancy
+wlz,DP+SP vs SP,Male,4-6 months,"Child antimalarial use (1-3 months), Any placental malaria, Past placental malaria"
+wlz,DP+SP vs SP,Male,7-9 months,Small for gestational age
+wlz,DP+SP vs SP,Male,10-12 months,Metronidazole use during pregnancy
+wlz,DP+SP vs SP,Primigravida,1-3 months,"Any placental malaria, Past placental malaria"
+wlz,DP+SP vs SP,Primigravida,4-6 months,"Child beta-lactam use (1-3 months), Child antibacterial use (1-3 months)"
+wlz,DP+SP vs SP,Primigravida,10-12 months,"Child antibacterial use (7-9 months), Any uncomplicated malaria during pregnancy"
+wlz,DP+SP vs SP,Multigravida,7-9 months,Small for gestational age
+wlz,DP+SP vs SP,Multigravida,10-12 months,Small for gestational age

@@ -1,0 +1,59 @@
+outcome,contrast,age,total,indirect,iie_direction,mediator
+wlz,DP+SP vs SP,1-3 months,"-0.18 (-0.39, 0.03)","*0.04 (0.02, 0.06)",All,"Active placental malaria, Small for gestational age"
+wlz,DP+SP vs SP,1-3 months,"-0.18 (-0.39, 0.03)","*0.06 (0.02, 0.10)",Positive,Active placental malaria
+wlz,DP+SP vs SP,1-3 months,"-0.18 (-0.39, 0.03)","-0.01 (-0.05, 0.03)",Negative,Small for gestational age
+wlz,DP+SP vs SP,4-6 months,"*-0.28 (-0.49, -0.07)","0.00 (-0.07, 0.08)",All,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP+SP vs SP,4-6 months,"*-0.28 (-0.49, -0.07)","0.02 (-0.05, 0.09)",Positive,Any anemia during pregnancy
+wlz,DP+SP vs SP,4-6 months,"*-0.28 (-0.49, -0.07)","0.01 (-0.07, 0.08)",Negative,Small for gestational age
+wlz,DP+SP vs SP,7-9 months,"-0.08 (-0.29, 0.12)","-0.02 (-0.06, 0.02)",All,Small for gestational age
+wlz,DP+SP vs SP,7-9 months,"-0.08 (-0.29, 0.12)","*-0.02 (-0.04, -0.00)",Negative,Small for gestational age
+wlz,DP+SP vs SP,10-12 months,"-0.09 (-0.30, 0.12)","-0.02 (-0.07, 0.03)",All,Small for gestational age
+wlz,DP+SP vs SP,10-12 months,"-0.09 (-0.30, 0.12)","-0.02 (-0.08, 0.05)",Negative,Small for gestational age
+wlz,DP+SP vs DP,1-3 months,"-0.09 (-0.31, 0.12)","-0.01 (-0.03, 0.01)",All,Small for gestational age
+wlz,DP+SP vs DP,1-3 months,"-0.09 (-0.31, 0.12)","-0.00 (-0.08, 0.08)",Negative,Small for gestational age
+wlz,DP+SP vs DP,4-6 months,"-0.16 (-0.38, 0.05)","-0.01 (-0.06, 0.03)",All,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP+SP vs DP,4-6 months,"-0.16 (-0.38, 0.05)","*-0.05 (-0.09, -0.01)",Negative,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP+SP vs DP,7-9 months,"-0.00 (-0.19, 0.19)","-0.02 (-0.14, 0.10)",All,"Child antibacterial use (1-3 months), Small for gestational age"
+wlz,DP+SP vs DP,7-9 months,"-0.00 (-0.19, 0.19)","0.01 (-0.01, 0.03)",Positive,Child antibacterial use (1-3 months)
+wlz,DP+SP vs DP,7-9 months,"-0.00 (-0.19, 0.19)","*-0.02 (-0.03, -0.00)",Negative,Small for gestational age
+wlz,DP+SP vs DP,10-12 months,"0.01 (-0.19, 0.20)","-0.02 (-0.10, 0.06)",All,"Child beta-lactam use (1-3 months), Small for gestational age"
+wlz,DP+SP vs DP,10-12 months,"0.01 (-0.19, 0.20)","0.01 (-0.01, 0.03)",Positive,Child beta-lactam use (1-3 months)
+wlz,DP+SP vs DP,10-12 months,"0.01 (-0.19, 0.20)","0.00 (-0.09, 0.09)",Negative,Small for gestational age
+wlz,DP vs SP,1-3 months,"-0.10 (-0.31, 0.10)","0.04 (-0.01, 0.08)",All,"Active placental malaria, Small for gestational age"
+wlz,DP vs SP,1-3 months,"-0.10 (-0.31, 0.10)","*0.05 (0.02, 0.08)",Positive,Active placental malaria
+wlz,DP vs SP,1-3 months,"-0.10 (-0.31, 0.10)","-0.00 (-0.12, 0.11)",Negative,Small for gestational age
+wlz,DP vs SP,4-6 months,"-0.12 (-0.33, 0.08)","0.00 (-0.09, 0.09)",All,"Any anemia during pregnancy, Small for gestational age"
+wlz,DP vs SP,4-6 months,"-0.12 (-0.33, 0.08)","0.03 (-0.02, 0.07)",Positive,Any anemia during pregnancy
+wlz,DP vs SP,4-6 months,"-0.12 (-0.33, 0.08)","0.02 (-0.03, 0.06)",Negative,Small for gestational age
+wlz,DP vs SP,7-9 months,"-0.10 (-0.29, 0.10)","0.00 (-0.13, 0.14)",All,Small for gestational age
+wlz,DP vs SP,7-9 months,"-0.10 (-0.29, 0.10)","-0.00 (-0.00, 0.00)",Negative,Small for gestational age
+wlz,DP vs SP,10-12 months,"-0.13 (-0.33, 0.06)","0.03 (-0.03, 0.10)",All,Small for gestational age
+wlz,DP vs SP,10-12 months,"-0.13 (-0.33, 0.06)","-0.01 (-0.03, 0.02)",Negative,Small for gestational age
+laz,DP+SP vs SP,1-3 months,"-0.04 (-0.23, 0.16)","-0.01 (-0.13, 0.11)",All,"High-grade past placental malaria, Below median gestational weight gain per week, Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,1-3 months,"-0.04 (-0.23, 0.16)","*0.06 (0.02, 0.10)",Positive,High-grade past placental malaria
+laz,DP+SP vs SP,1-3 months,"-0.04 (-0.23, 0.16)","*-0.15 (-0.23, -0.08)",Negative,"Below median gestational weight gain per week, Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,4-6 months,"0.00 (-0.19, 0.20)","-0.08 (-0.19, 0.03)",All,"Below median gestational weight gain per week, Low birth weight, Small for gestational age"
+laz,DP+SP vs SP,4-6 months,"0.00 (-0.19, 0.20)","-0.08 (-0.19, 0.03)",Negative,"Below median gestational weight gain per week, Low birth weight, Small for gestational age"
+laz,DP+SP vs SP,7-9 months,"-0.18 (-0.38, 0.01)","*-0.07 (-0.13, -0.02)",All,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,7-9 months,"-0.18 (-0.38, 0.01)","-0.04 (-0.13, 0.04)",Negative,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,10-12 months,"-0.17 (-0.36, 0.03)","-0.05 (-0.13, 0.03)",All,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,10-12 months,"-0.17 (-0.36, 0.03)","-0.06 (-0.17, 0.05)",Negative,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs DP,1-3 months,"-0.06 (-0.26, 0.14)","-0.03 (-0.15, 0.08)",All,"Below median gestational weight gain per week, Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,1-3 months,"-0.06 (-0.26, 0.14)","-0.01 (-0.03, 0.01)",Positive,Below median gestational weight gain per week
+laz,DP+SP vs DP,1-3 months,"-0.06 (-0.26, 0.14)","-0.04 (-0.08, 0.00)",Negative,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,4-6 months,"-0.09 (-0.29, 0.10)","-0.03 (-0.09, 0.03)",All,"Below median gestational weight gain per week, Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,4-6 months,"-0.09 (-0.29, 0.10)","0.01 (-0.01, 0.02)",Positive,Below median gestational weight gain per week
+laz,DP+SP vs DP,4-6 months,"-0.09 (-0.29, 0.10)","-0.04 (-0.10, 0.03)",Negative,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,7-9 months,"*-0.28 (-0.48, -0.08)","-0.02 (-0.07, 0.02)",All,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,7-9 months,"*-0.28 (-0.48, -0.08)","*-0.03 (-0.05, -0.00)",Negative,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,10-12 months,"*-0.28 (-0.47, -0.09)","*-0.03 (-0.05, -0.02)",All,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,10-12 months,"*-0.28 (-0.47, -0.09)","*-0.03 (-0.05, -0.01)",Negative,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP vs SP,1-3 months,"0.02 (-0.16, 0.20)","0.00 (-0.05, 0.05)",All,"High-grade past placental malaria, Below median gestational weight gain per week, Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,1-3 months,"0.02 (-0.16, 0.20)","*0.08 (0.04, 0.11)",Positive,High-grade past placental malaria
+laz,DP vs SP,1-3 months,"0.02 (-0.16, 0.20)","*-0.08 (-0.13, -0.03)",Negative,"Below median gestational weight gain per week, Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,4-6 months,"0.09 (-0.10, 0.28)","*-0.06 (-0.11, -0.01)",All,"Below median gestational weight gain per week, Low birth weight, Small for gestational age"
+laz,DP vs SP,4-6 months,"0.09 (-0.10, 0.28)","-0.04 (-0.11, 0.03)",Negative,"Below median gestational weight gain per week, Low birth weight, Small for gestational age"
+laz,DP vs SP,7-9 months,"0.12 (-0.08, 0.31)","*-0.05 (-0.10, -0.00)",All,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,7-9 months,"0.12 (-0.08, 0.31)","-0.03 (-0.14, 0.09)",Negative,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,10-12 months,"0.14 (-0.05, 0.34)","0.00 (-0.05, 0.06)",All,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,10-12 months,"0.14 (-0.05, 0.34)","0.01 (-0.01, 0.03)",Negative,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"

@@ -1,0 +1,286 @@
+strat,mediator_label,mediator_age,DP+SP,DP,SP,DP+SP vs SP,DP+SP vs DP,DP vs SP
+Overall,Any uncomplicated malaria during pregnancy,,10 (4.2%),9 (3.4%),52 (20.3%),"*0.21 (0.16, 0.28)",NA,"*0.17 (0.12, 0.23)"
+Overall,Any complicated malaria during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Overall,Any parasitemia during pregnancy,,208 (86.7%),221 (83.4%),231 (90.2%),"*0.95 (0.92, 0.97)","1.02 (0.99, 1.06)","*0.93 (0.90, 0.96)"
+Overall,Any placental malaria,,117 (51.1%),111 (42.9%),163 (67.1%),"*0.74 (0.69, 0.79)","*1.15 (1.07, 1.25)","*0.65 (0.60, 0.69)"
+Overall,Past placental malaria,,116 (50.7%),110 (42.5%),162 (66.7%),"*0.74 (0.69, 0.79)","*1.16 (1.07, 1.25)","*0.64 (0.60, 0.69)"
+Overall,Active placental malaria,,3 (1.3%),3 (1.2%),24 (9.9%),"*0.13 (0.08, 0.24)",NA,"*0.12 (0.07, 0.21)"
+Overall,High-grade past placental malaria,,0 (0.0%),1 (0.9%),24 (14.8%),"*0.00 (0.00, 0.00)",NA,"*0.05 (0.02, 0.12)"
+Overall,Any anemia during pregnancy,,139 (57.9%),129 (48.7%),168 (65.6%),"*0.89 (0.84, 0.95)","*1.16 (1.08, 1.26)","*0.76 (0.71, 0.82)"
+Overall,Any severe anemia during pregnancy,,4 (1.7%),1 (0.4%),7 (2.7%),NA,NA,NA
+Overall,Azithromycin use during pregnancy,,2 (0.8%),4 (1.5%),0 (0.0%),NA,NA,NA
+Overall,Tetracycline use during pregnancy,,1 (0.4%),0 (0.0%),3 (1.2%),NA,NA,NA
+Overall,Doxycycline use during pregnancy,,0 (0.0%),0 (0.0%),1 (0.4%),NA,NA,NA
+Overall,Metronidazole use during pregnancy,,78 (32.5%),91 (34.3%),109 (42.6%),"*0.76 (0.69, 0.85)","0.95 (0.85, 1.06)","*0.80 (0.73, 0.89)"
+Overall,Ferrous use during pregnancy,,240 (100.0%),265 (100.0%),256 (100.0%),"1.00 (1.00, 1.00)","1.00 (1.00, 1.00)","1.00 (1.00, 1.00)"
+Overall,Below median gestational weight gain per week,,118 (50.9%),138 (52.9%),100 (40.0%),"*1.22 (1.12, 1.33)","*0.91 (0.85, 0.98)","*1.30 (1.20, 1.42)"
+Overall,Preterm birth,,9 (3.8%),11 (4.2%),7 (2.7%),NA,"1.11 (0.78, 1.60)",NA
+Overall,Low birth weight,,15 (6.2%),17 (6.4%),9 (3.5%),"*1.82 (1.20, 2.75)","1.10 (0.78, 1.55)","*1.82 (1.25, 2.65)"
+Overall,Small for gestational age,,58 (24.2%),56 (21.1%),52 (20.3%),"*1.33 (1.14, 1.55)","*1.26 (1.08, 1.46)","1.13 (0.97, 1.32)"
+Overall,Child uncomplicated malaria ,1-3 months,27 (11.2%),24 (9.1%),18 (7.0%),"*1.79 (1.38, 2.32)","1.12 (0.88, 1.42)","*1.41 (1.06, 1.87)"
+Overall,Child uncomplicated malaria ,4-6 months,47 (19.6%),44 (16.6%),45 (17.6%),"*1.28 (1.09, 1.49)","*1.26 (1.07, 1.48)","1.00 (0.85, 1.17)"
+Overall,Child uncomplicated malaria ,7-9 months,41 (17.1%),62 (23.4%),47 (18.4%),"1.05 (0.89, 1.23)","*0.71 (0.61, 0.83)","*1.53 (1.32, 1.77)"
+Overall,Child complicated malaria ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Overall,Child complicated malaria ,4-6 months,1 (0.4%),1 (0.4%),1 (0.4%),NA,NA,NA
+Overall,Child complicated malaria ,7-9 months,1 (0.4%),3 (1.1%),1 (0.4%),NA,NA,NA
+Overall,Child any parasitemia ,1-3 months,49 (20.4%),55 (20.8%),46 (18.0%),"1.17 (1.00, 1.38)","0.96 (0.82, 1.13)","*1.22 (1.04, 1.43)"
+Overall,Child any parasitemia ,4-6 months,94 (39.2%),93 (35.1%),95 (37.1%),"*1.14 (1.03, 1.25)","*1.16 (1.05, 1.28)","1.00 (0.90, 1.11)"
+Overall,Child any parasitemia ,7-9 months,81 (33.8%),112 (42.3%),96 (37.5%),"0.98 (0.89, 1.08)","*0.88 (0.79, 0.97)","*1.20 (1.09, 1.32)"
+Overall,Child anemia ,2 months,83 (60.1%),105 (61.8%),104 (61.5%),"0.99 (0.91, 1.07)","0.96 (0.88, 1.04)","0.98 (0.91, 1.06)"
+Overall,Child anemia ,6 months,98 (71.0%),116 (68.2%),111 (65.7%),"*1.13 (1.06, 1.21)","*1.08 (1.01, 1.15)","1.02 (0.95, 1.09)"
+Overall,Child anemia ,13 months,107 (77.5%),126 (74.1%),120 (71.0%),"*1.14 (1.08, 1.21)","1.04 (0.99, 1.11)","1.04 (0.98, 1.11)"
+Overall,Child severe anemia ,2 months,0 (0.0%),6 (3.5%),1 (0.6%),NA,NA,NA
+Overall,Child severe anemia ,6 months,9 (6.5%),10 (5.9%),5 (3.0%),NA,NA,NA
+Overall,Child severe anemia ,13 months,3 (2.2%),12 (7.1%),5 (3.0%),NA,NA,NA
+Overall,Child antimalarial use ,1-3 months,25 (10.6%),24 (9.3%),18 (7.1%),"*1.63 (1.25, 2.11)","1.03 (0.81, 1.31)","*1.43 (1.08, 1.89)"
+Overall,Child antimalarial use ,4-6 months,49 (20.8%),45 (17.5%),48 (19.0%),"*1.25 (1.07, 1.45)","*1.31 (1.12, 1.54)","0.95 (0.81, 1.11)"
+Overall,Child antimalarial use ,7-9 months,42 (17.8%),65 (25.3%),51 (20.2%),"0.98 (0.84, 1.15)","*0.69 (0.59, 0.81)","*1.47 (1.28, 1.68)"
+Overall,Child antiparasitic use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Overall,Child antiparasitic use ,4-6 months,2 (0.8%),0 (0.0%),1 (0.4%),NA,NA,NA
+Overall,Child antiparasitic use ,7-9 months,0 (0.0%),1 (0.4%),1 (0.4%),NA,NA,NA
+Overall,Child antiviral use ,1-3 months,0 (0.0%),1 (0.4%),0 (0.0%),NA,NA,NA
+Overall,Child antiviral use ,4-6 months,0 (0.0%),0 (0.0%),2 (0.8%),NA,NA,NA
+Overall,Child antiviral use ,7-9 months,0 (0.0%),1 (0.4%),0 (0.0%),NA,NA,NA
+Overall,Child antibacterial use ,1-3 months,151 (64.0%),148 (57.6%),157 (62.1%),"1.05 (0.99, 1.12)","*1.09 (1.02, 1.16)","0.94 (0.88, 1.01)"
+Overall,Child antibacterial use ,4-6 months,185 (78.4%),186 (72.4%),194 (76.7%),"1.04 (0.99, 1.08)","*1.11 (1.06, 1.17)","*0.93 (0.89, 0.98)"
+Overall,Child antibacterial use ,7-9 months,166 (70.3%),184 (71.6%),173 (68.4%),"1.04 (0.99, 1.10)","0.99 (0.94, 1.05)","*1.05 (1.00, 1.11)"
+Overall,Child beta-lactam use ,1-3 months,143 (60.6%),141 (54.9%),148 (58.5%),"1.06 (0.99, 1.13)","*1.08 (1.01, 1.16)","0.95 (0.89, 1.02)"
+Overall,Child beta-lactam use ,4-6 months,174 (73.7%),181 (70.4%),188 (74.3%),"1.01 (0.96, 1.06)","*1.08 (1.03, 1.13)","*0.93 (0.89, 0.98)"
+Overall,Child beta-lactam use ,7-9 months,154 (65.3%),177 (68.9%),162 (64.0%),"1.03 (0.97, 1.09)","0.96 (0.90, 1.01)","*1.08 (1.02, 1.14)"
+Overall,Child fluoroquinolone use ,1-3 months,0 (0.0%),0 (0.0%),2 (0.8%),NA,NA,NA
+Overall,Child fluoroquinolone use ,4-6 months,0 (0.0%),2 (0.8%),1 (0.4%),NA,NA,NA
+Overall,Child fluoroquinolone use ,7-9 months,0 (0.0%),3 (1.2%),2 (0.8%),NA,NA,NA
+Overall,Child sulfonamide use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Overall,Child sulfonamide use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Overall,Child sulfonamide use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Overall,Child other antibacterial use ,1-3 months,1 (0.4%),3 (1.2%),3 (1.2%),NA,NA,NA
+Overall,Child other antibacterial use ,4-6 months,2 (0.8%),7 (2.7%),12 (4.7%),NA,NA,NA
+Overall,Child other antibacterial use ,7-9 months,1 (0.4%),4 (1.6%),9 (3.6%),NA,NA,NA
+Primigravida,Any uncomplicated malaria during pregnancy,,4 (7.7%),4 (6.7%),28 (49.1%),"*0.14 (0.09, 0.22)",NA,"*0.12 (0.08, 0.19)"
+Primigravida,Any complicated malaria during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Any parasitemia during pregnancy,,46 (88.5%),51 (85.0%),55 (96.5%),"*0.95 (0.90, 0.99)","1.04 (0.99, 1.10)","*0.94 (0.90, 0.98)"
+Primigravida,Any placental malaria,,39 (78.0%),48 (80.0%),47 (92.2%),"*0.92 (0.86, 0.98)","1.02 (0.95, 1.11)","*0.93 (0.87, 1.00)"
+Primigravida,Past placental malaria,,39 (78.0%),47 (78.3%),47 (92.2%),"*0.92 (0.86, 0.98)","1.06 (0.98, 1.15)","*0.91 (0.84, 0.97)"
+Primigravida,Active placental malaria,,2 (4.0%),2 (3.3%),11 (21.6%),NA,NA,NA
+Primigravida,High-grade past placental malaria,,0 (0.0%),1 (2.1%),17 (36.2%),NA,NA,NA
+Primigravida,Any anemia during pregnancy,,27 (51.9%),31 (51.7%),50 (87.7%),"*0.59 (0.52, 0.68)","0.92 (0.78, 1.08)","*0.60 (0.53, 0.68)"
+Primigravida,Any severe anemia during pregnancy,,1 (1.9%),0 (0.0%),4 (7.0%),NA,NA,NA
+Primigravida,Azithromycin use during pregnancy,,1 (1.9%),2 (3.3%),0 (0.0%),NA,NA,NA
+Primigravida,Tetracycline use during pregnancy,,1 (1.9%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Doxycycline use during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Metronidazole use during pregnancy,,24 (46.2%),23 (38.3%),29 (50.9%),"0.94 (0.77, 1.15)","1.06 (0.87, 1.29)","0.83 (0.68, 1.01)"
+Primigravida,Ferrous use during pregnancy,,52 (100.0%),60 (100.0%),57 (100.0%),"1.00 (1.00, 1.00)","1.00 (1.00, 1.00)","1.00 (1.00, 1.00)"
+Primigravida,Below median gestational weight gain per week,,27 (55.1%),34 (56.7%),25 (44.6%),"1.04 (0.86, 1.26)","*0.76 (0.65, 0.88)","*1.30 (1.09, 1.55)"
+Primigravida,Preterm birth,,3 (5.8%),2 (3.3%),4 (7.0%),NA,NA,NA
+Primigravida,Low birth weight,,7 (13.5%),5 (8.3%),6 (10.5%),NA,NA,NA
+Primigravida,Small for gestational age,,17 (32.7%),18 (30.0%),16 (28.1%),"1.16 (0.85, 1.58)","1.07 (0.81, 1.42)","1.18 (0.90, 1.53)"
+Primigravida,Child uncomplicated malaria ,1-3 months,5 (9.6%),3 (5.0%),4 (7.0%),NA,NA,NA
+Primigravida,Child uncomplicated malaria ,4-6 months,14 (26.9%),9 (15.0%),14 (24.6%),"1.18 (0.85, 1.66)","*3.41 (2.24, 5.19)","*0.63 (0.42, 0.94)"
+Primigravida,Child uncomplicated malaria ,7-9 months,12 (23.1%),10 (16.7%),12 (21.1%),"0.90 (0.66, 1.22)","1.16 (0.79, 1.70)","1.16 (0.82, 1.66)"
+Primigravida,Child complicated malaria ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child complicated malaria ,4-6 months,1 (1.9%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child complicated malaria ,7-9 months,0 (0.0%),0 (0.0%),1 (1.8%),NA,NA,NA
+Primigravida,Child any parasitemia ,1-3 months,8 (15.4%),9 (15.0%),13 (22.8%),"0.75 (0.48, 1.16)",NA,"0.82 (0.55, 1.21)"
+Primigravida,Child any parasitemia ,4-6 months,21 (40.4%),20 (33.3%),26 (45.6%),"0.93 (0.75, 1.16)","*1.47 (1.16, 1.87)","0.84 (0.67, 1.06)"
+Primigravida,Child any parasitemia ,7-9 months,18 (34.6%),22 (36.7%),26 (45.6%),"*0.59 (0.48, 0.74)","0.83 (0.65, 1.06)","*0.74 (0.58, 0.94)"
+Primigravida,Child anemia ,2 months,18 (62.1%),27 (73.0%),22 (55.0%),"1.10 (0.89, 1.37)","*0.79 (0.67, 0.94)","1.04 (0.86, 1.26)"
+Primigravida,Child anemia ,6 months,20 (69.0%),30 (81.1%),26 (65.0%),"0.99 (0.84, 1.18)","*0.83 (0.72, 0.95)","*1.17 (1.02, 1.36)"
+Primigravida,Child anemia ,13 months,22 (75.9%),30 (81.1%),30 (75.0%),"0.93 (0.83, 1.05)","*0.81 (0.72, 0.92)","1.05 (0.93, 1.18)"
+Primigravida,Child severe anemia ,2 months,0 (0.0%),2 (5.4%),0 (0.0%),NA,NA,NA
+Primigravida,Child severe anemia ,6 months,3 (10.3%),5 (13.5%),2 (5.0%),NA,NA,NA
+Primigravida,Child severe anemia ,13 months,3 (10.3%),4 (10.8%),1 (2.5%),NA,NA,NA
+Primigravida,Child antimalarial use ,1-3 months,4 (8.0%),3 (5.4%),5 (8.9%),NA,NA,NA
+Primigravida,Child antimalarial use ,4-6 months,14 (28.0%),8 (14.3%),16 (28.6%),"0.87 (0.62, 1.22)","*3.89 (2.48, 6.09)","*0.44 (0.29, 0.66)"
+Primigravida,Child antimalarial use ,7-9 months,12 (24.0%),11 (19.6%),14 (25.0%),"0.74 (0.53, 1.02)","1.00 (0.69, 1.44)","1.12 (0.80, 1.57)"
+Primigravida,Child antiparasitic use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child antiparasitic use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child antiparasitic use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child antiviral use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child antiviral use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child antiviral use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child antibacterial use ,1-3 months,30 (60.0%),25 (44.6%),29 (51.8%),"*1.23 (1.04, 1.46)","*1.33 (1.12, 1.58)","*0.68 (0.55, 0.84)"
+Primigravida,Child antibacterial use ,4-6 months,37 (74.0%),38 (67.9%),40 (71.4%),"1.00 (0.88, 1.12)","*1.33 (1.18, 1.50)","0.92 (0.81, 1.05)"
+Primigravida,Child antibacterial use ,7-9 months,33 (66.0%),41 (73.2%),41 (73.2%),"*0.85 (0.74, 0.97)","0.93 (0.83, 1.05)","1.02 (0.93, 1.13)"
+Primigravida,Child beta-lactam use ,1-3 months,28 (56.0%),24 (42.9%),27 (48.2%),"1.20 (1.00, 1.44)","*1.29 (1.07, 1.54)","*0.68 (0.55, 0.85)"
+Primigravida,Child beta-lactam use ,4-6 months,37 (74.0%),38 (67.9%),37 (66.1%),"1.03 (0.91, 1.17)","*1.33 (1.18, 1.50)","0.99 (0.87, 1.13)"
+Primigravida,Child beta-lactam use ,7-9 months,31 (62.0%),40 (71.4%),37 (66.1%),"0.93 (0.80, 1.07)","0.92 (0.81, 1.04)","*1.13 (1.02, 1.26)"
+Primigravida,Child fluoroquinolone use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child fluoroquinolone use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child fluoroquinolone use ,7-9 months,0 (0.0%),1 (1.8%),0 (0.0%),NA,NA,NA
+Primigravida,Child sulfonamide use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child sulfonamide use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child sulfonamide use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Primigravida,Child other antibacterial use ,1-3 months,0 (0.0%),1 (1.8%),1 (1.8%),NA,NA,NA
+Primigravida,Child other antibacterial use ,4-6 months,0 (0.0%),1 (1.8%),0 (0.0%),NA,NA,NA
+Primigravida,Child other antibacterial use ,7-9 months,0 (0.0%),1 (1.8%),3 (5.4%),NA,NA,NA
+Multigravida,Any uncomplicated malaria during pregnancy,,6 (3.2%),5 (2.4%),24 (12.1%),"*0.27 (0.18, 0.41)",NA,"*0.24 (0.15, 0.37)"
+Multigravida,Any complicated malaria during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Multigravida,Any parasitemia during pregnancy,,162 (86.2%),170 (82.9%),176 (88.4%),"*0.96 (0.93, 0.99)","1.02 (0.98, 1.06)","*0.94 (0.90, 0.97)"
+Multigravida,Any placental malaria,,78 (43.6%),63 (31.7%),116 (60.4%),"*0.69 (0.64, 0.75)","*1.29 (1.15, 1.45)","*0.53 (0.48, 0.59)"
+Multigravida,Past placental malaria,,77 (43.0%),63 (31.7%),115 (59.9%),"*0.69 (0.64, 0.76)","*1.28 (1.14, 1.43)","*0.54 (0.49, 0.60)"
+Multigravida,Active placental malaria,,1 (0.6%),1 (0.5%),13 (6.8%),NA,NA,NA
+Multigravida,High-grade past placental malaria,,0 (0.0%),0 (0.0%),7 (6.1%),NA,NA,NA
+Multigravida,Any anemia during pregnancy,,112 (59.6%),98 (47.8%),118 (59.3%),"1.01 (0.94, 1.09)","*1.24 (1.14, 1.36)","*0.82 (0.76, 0.89)"
+Multigravida,Any severe anemia during pregnancy,,3 (1.6%),1 (0.5%),3 (1.5%),NA,NA,NA
+Multigravida,Azithromycin use during pregnancy,,1 (0.5%),2 (1.0%),0 (0.0%),NA,NA,NA
+Multigravida,Tetracycline use during pregnancy,,0 (0.0%),0 (0.0%),3 (1.5%),NA,NA,NA
+Multigravida,Doxycycline use during pregnancy,,0 (0.0%),0 (0.0%),1 (0.5%),NA,NA,NA
+Multigravida,Metronidazole use during pregnancy,,54 (28.7%),68 (33.2%),80 (40.2%),"*0.72 (0.64, 0.81)","*0.86 (0.75, 0.98)","*0.84 (0.75, 0.95)"
+Multigravida,Ferrous use during pregnancy,,188 (100.0%),205 (100.0%),199 (100.0%),"1.00 (1.00, 1.00)","1.00 (1.00, 1.00)","1.00 (1.00, 1.00)"
+Multigravida,Below median gestational weight gain per week,,91 (49.7%),104 (51.7%),75 (38.7%),"*1.24 (1.12, 1.38)","*0.91 (0.83, 0.99)","*1.30 (1.17, 1.44)"
+Multigravida,Preterm birth,,6 (3.2%),9 (4.4%),3 (1.5%),NA,NA,NA
+Multigravida,Low birth weight,,8 (4.3%),12 (5.9%),3 (1.5%),NA,"0.92 (0.58, 1.44)",NA
+Multigravida,Small for gestational age,,41 (21.8%),38 (18.5%),36 (18.1%),"*1.52 (1.26, 1.84)","*1.36 (1.13, 1.64)","*1.26 (1.04, 1.51)"
+Multigravida,Child uncomplicated malaria ,1-3 months,22 (11.7%),21 (10.2%),14 (7.0%),"*1.86 (1.36, 2.54)","0.99 (0.76, 1.28)","*1.46 (1.07, 1.98)"
+Multigravida,Child uncomplicated malaria ,4-6 months,33 (17.6%),35 (17.1%),31 (15.6%),"*1.34 (1.12, 1.60)","0.99 (0.82, 1.19)","1.19 (0.98, 1.44)"
+Multigravida,Child uncomplicated malaria ,7-9 months,29 (15.4%),52 (25.4%),35 (17.6%),"1.02 (0.84, 1.24)","*0.61 (0.50, 0.73)","*1.66 (1.42, 1.95)"
+Multigravida,Child complicated malaria ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Multigravida,Child complicated malaria ,4-6 months,0 (0.0%),1 (0.5%),1 (0.5%),NA,NA,NA
+Multigravida,Child complicated malaria ,7-9 months,1 (0.5%),3 (1.5%),0 (0.0%),NA,NA,NA
+Multigravida,Child any parasitemia ,1-3 months,41 (21.8%),46 (22.4%),33 (16.6%),"*1.37 (1.14, 1.65)","0.93 (0.78, 1.10)","*1.38 (1.15, 1.65)"
+Multigravida,Child any parasitemia ,4-6 months,73 (38.8%),73 (35.6%),69 (34.7%),"*1.24 (1.11, 1.39)","1.11 (0.99, 1.23)","1.06 (0.94, 1.19)"
+Multigravida,Child any parasitemia ,7-9 months,63 (33.5%),90 (43.9%),70 (35.2%),"1.09 (0.97, 1.23)","*0.84 (0.75, 0.94)","*1.32 (1.19, 1.47)"
+Multigravida,Child anemia ,2 months,65 (59.6%),78 (58.6%),82 (63.6%),"0.96 (0.88, 1.05)","1.01 (0.92, 1.12)","0.92 (0.84, 1.00)"
+Multigravida,Child anemia ,6 months,78 (71.6%),86 (64.7%),85 (65.9%),"*1.17 (1.09, 1.27)","*1.15 (1.06, 1.24)","0.97 (0.89, 1.05)"
+Multigravida,Child anemia ,13 months,85 (78.0%),96 (72.2%),90 (69.8%),"*1.19 (1.11, 1.27)","*1.10 (1.03, 1.18)","1.03 (0.96, 1.11)"
+Multigravida,Child severe anemia ,2 months,0 (0.0%),4 (3.0%),1 (0.8%),NA,NA,NA
+Multigravida,Child severe anemia ,6 months,6 (5.5%),5 (3.8%),3 (2.3%),NA,NA,NA
+Multigravida,Child severe anemia ,13 months,0 (0.0%),8 (6.0%),4 (3.1%),NA,NA,NA
+Multigravida,Child antimalarial use ,1-3 months,21 (11.3%),21 (10.4%),13 (6.6%),"*1.81 (1.32, 2.48)","0.96 (0.74, 1.25)","*1.56 (1.14, 2.14)"
+Multigravida,Child antimalarial use ,4-6 months,35 (18.8%),37 (18.4%),32 (16.2%),"*1.34 (1.13, 1.60)","1.01 (0.85, 1.21)","1.20 (0.99, 1.45)"
+Multigravida,Child antimalarial use ,7-9 months,30 (16.1%),54 (26.9%),37 (18.8%),"0.98 (0.81, 1.19)","*0.60 (0.50, 0.72)","*1.61 (1.37, 1.88)"
+Multigravida,Child antiparasitic use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Multigravida,Child antiparasitic use ,4-6 months,2 (1.1%),0 (0.0%),1 (0.5%),NA,NA,NA
+Multigravida,Child antiparasitic use ,7-9 months,0 (0.0%),1 (0.5%),1 (0.5%),NA,NA,NA
+Multigravida,Child antiviral use ,1-3 months,0 (0.0%),1 (0.5%),0 (0.0%),NA,NA,NA
+Multigravida,Child antiviral use ,4-6 months,0 (0.0%),0 (0.0%),2 (1.0%),NA,NA,NA
+Multigravida,Child antiviral use ,7-9 months,0 (0.0%),1 (0.5%),0 (0.0%),NA,NA,NA
+Multigravida,Child antibacterial use ,1-3 months,121 (65.1%),123 (61.2%),128 (65.0%),"1.03 (0.97, 1.11)","1.04 (0.97, 1.12)","0.96 (0.90, 1.03)"
+Multigravida,Child antibacterial use ,4-6 months,148 (79.6%),148 (73.6%),154 (78.2%),"1.05 (1.00, 1.09)","*1.09 (1.04, 1.15)","*0.94 (0.89, 0.99)"
+Multigravida,Child antibacterial use ,7-9 months,133 (71.5%),143 (71.1%),132 (67.0%),"*1.08 (1.02, 1.15)","1.02 (0.96, 1.08)","*1.06 (1.00, 1.13)"
+Multigravida,Child beta-lactam use ,1-3 months,115 (61.8%),117 (58.2%),121 (61.4%),"1.04 (0.96, 1.11)","1.04 (0.96, 1.12)","0.96 (0.90, 1.04)"
+Multigravida,Child beta-lactam use ,4-6 months,137 (73.7%),143 (71.1%),151 (76.6%),"0.99 (0.94, 1.04)","1.05 (0.99, 1.11)","*0.92 (0.87, 0.97)"
+Multigravida,Child beta-lactam use ,7-9 months,123 (66.1%),137 (68.2%),125 (63.5%),"1.06 (0.99, 1.13)","0.98 (0.92, 1.05)","*1.07 (1.01, 1.14)"
+Multigravida,Child fluoroquinolone use ,1-3 months,0 (0.0%),0 (0.0%),2 (1.0%),NA,NA,NA
+Multigravida,Child fluoroquinolone use ,4-6 months,0 (0.0%),2 (1.0%),1 (0.5%),NA,NA,NA
+Multigravida,Child fluoroquinolone use ,7-9 months,0 (0.0%),2 (1.0%),2 (1.0%),NA,NA,NA
+Multigravida,Child sulfonamide use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Multigravida,Child sulfonamide use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Multigravida,Child sulfonamide use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Multigravida,Child other antibacterial use ,1-3 months,1 (0.5%),2 (1.0%),2 (1.0%),NA,NA,NA
+Multigravida,Child other antibacterial use ,4-6 months,2 (1.1%),6 (3.0%),12 (6.1%),NA,NA,NA
+Multigravida,Child other antibacterial use ,7-9 months,1 (0.5%),3 (1.5%),6 (3.0%),NA,NA,NA
+Female,Any uncomplicated malaria during pregnancy,,5 (4.0%),3 (2.5%),18 (15.3%),"*0.19 (0.13, 0.28)",NA,"*0.20 (0.12, 0.34)"
+Female,Any complicated malaria during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Any parasitemia during pregnancy,,111 (88.8%),100 (82.0%),105 (89.0%),"0.99 (0.95, 1.03)","*1.06 (1.01, 1.11)","*0.92 (0.88, 0.96)"
+Female,Any placental malaria,,60 (50.4%),49 (40.8%),67 (60.4%),"*0.74 (0.67, 0.82)","*1.14 (1.02, 1.27)","*0.64 (0.58, 0.71)"
+Female,Past placental malaria,,60 (50.4%),48 (40.0%),67 (60.4%),"*0.74 (0.67, 0.82)","*1.17 (1.05, 1.31)","*0.62 (0.56, 0.69)"
+Female,Active placental malaria,,0 (0.0%),1 (0.8%),9 (8.1%),NA,NA,NA
+Female,High-grade past placental malaria,,0 (0.0%),1 (2.1%),7 (10.4%),NA,NA,NA
+Female,Any anemia during pregnancy,,67 (53.6%),62 (50.8%),74 (62.7%),"*0.85 (0.77, 0.93)","1.05 (0.94, 1.17)","*0.82 (0.75, 0.91)"
+Female,Any severe anemia during pregnancy,,0 (0.0%),0 (0.0%),5 (4.2%),NA,NA,NA
+Female,Azithromycin use during pregnancy,,0 (0.0%),2 (1.6%),0 (0.0%),NA,NA,NA
+Female,Tetracycline use during pregnancy,,0 (0.0%),0 (0.0%),1 (0.8%),NA,NA,NA
+Female,Doxycycline use during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Metronidazole use during pregnancy,,46 (36.8%),40 (32.8%),55 (46.6%),"*0.79 (0.69, 0.90)","1.14 (0.97, 1.34)","*0.66 (0.57, 0.77)"
+Female,Ferrous use during pregnancy,,125 (100.0%),122 (100.0%),118 (100.0%),"1.00 (1.00, 1.00)","1.00 (1.00, 1.00)","1.00 (1.00, 1.00)"
+Female,Below median gestational weight gain per week,,53 (44.5%),62 (51.2%),41 (36.3%),"1.12 (0.97, 1.29)","*0.83 (0.74, 0.93)","*1.37 (1.19, 1.57)"
+Female,Preterm birth,,7 (5.6%),4 (3.3%),3 (2.5%),NA,NA,NA
+Female,Low birth weight,,9 (7.2%),9 (7.4%),4 (3.4%),NA,NA,NA
+Female,Small for gestational age,,29 (23.2%),22 (18.0%),20 (16.9%),"*1.65 (1.27, 2.14)","*1.50 (1.20, 1.88)","1.10 (0.85, 1.41)"
+Female,Child uncomplicated malaria ,1-3 months,11 (8.8%),10 (8.2%),7 (5.9%),NA,"1.23 (0.87, 1.72)",NA
+Female,Child uncomplicated malaria ,4-6 months,27 (21.6%),18 (14.8%),20 (16.9%),"*1.42 (1.14, 1.77)","*1.74 (1.38, 2.20)","0.91 (0.72, 1.14)"
+Female,Child uncomplicated malaria ,7-9 months,21 (16.8%),31 (25.4%),23 (19.5%),"1.02 (0.81, 1.28)","*0.64 (0.51, 0.79)","*1.80 (1.47, 2.20)"
+Female,Child complicated malaria ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child complicated malaria ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child complicated malaria ,7-9 months,0 (0.0%),3 (2.5%),0 (0.0%),NA,NA,NA
+Female,Child any parasitemia ,1-3 months,24 (19.2%),22 (18.0%),16 (13.6%),"*1.50 (1.14, 1.99)","1.06 (0.84, 1.35)","*1.55 (1.18, 2.03)"
+Female,Child any parasitemia ,4-6 months,49 (39.2%),46 (37.7%),43 (36.4%),"*1.23 (1.07, 1.41)","1.10 (0.96, 1.25)","*1.19 (1.02, 1.38)"
+Female,Child any parasitemia ,7-9 months,44 (35.2%),54 (44.3%),45 (38.1%),"1.03 (0.90, 1.18)","*0.85 (0.74, 0.97)","*1.37 (1.19, 1.57)"
+Female,Child anemia ,2 months,42 (60.0%),42 (54.5%),46 (60.5%),"0.92 (0.82, 1.03)","1.08 (0.95, 1.23)","*0.77 (0.68, 0.88)"
+Female,Child anemia ,6 months,48 (68.6%),48 (62.3%),45 (59.2%),"*1.17 (1.05, 1.31)","1.10 (0.99, 1.23)","1.12 (0.99, 1.26)"
+Female,Child anemia ,13 months,54 (77.1%),51 (66.2%),48 (63.2%),"*1.23 (1.11, 1.35)","*1.13 (1.02, 1.24)","*1.13 (1.02, 1.26)"
+Female,Child severe anemia ,2 months,0 (0.0%),2 (2.6%),0 (0.0%),NA,NA,NA
+Female,Child severe anemia ,6 months,5 (7.1%),3 (3.9%),5 (6.6%),NA,NA,NA
+Female,Child severe anemia ,13 months,1 (1.4%),5 (6.5%),1 (1.3%),NA,NA,NA
+Female,Child antimalarial use ,1-3 months,10 (8.1%),9 (7.6%),6 (5.2%),NA,NA,NA
+Female,Child antimalarial use ,4-6 months,28 (22.8%),17 (14.4%),23 (20.0%),"*1.28 (1.04, 1.57)","*1.94 (1.52, 2.48)","*0.69 (0.55, 0.87)"
+Female,Child antimalarial use ,7-9 months,21 (17.1%),33 (28.0%),26 (22.6%),"0.91 (0.73, 1.13)","*0.61 (0.49, 0.76)","*1.61 (1.33, 1.95)"
+Female,Child antiparasitic use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child antiparasitic use ,4-6 months,2 (1.6%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child antiparasitic use ,7-9 months,0 (0.0%),1 (0.8%),1 (0.9%),NA,NA,NA
+Female,Child antiviral use ,1-3 months,0 (0.0%),1 (0.8%),0 (0.0%),NA,NA,NA
+Female,Child antiviral use ,4-6 months,0 (0.0%),0 (0.0%),1 (0.9%),NA,NA,NA
+Female,Child antiviral use ,7-9 months,0 (0.0%),1 (0.8%),0 (0.0%),NA,NA,NA
+Female,Child antibacterial use ,1-3 months,79 (64.2%),72 (61.0%),74 (64.3%),"1.05 (0.96, 1.14)","1.08 (0.98, 1.18)","0.99 (0.90, 1.08)"
+Female,Child antibacterial use ,4-6 months,97 (78.9%),80 (67.8%),88 (76.5%),"1.04 (0.98, 1.11)","*1.21 (1.13, 1.30)","*0.83 (0.77, 0.89)"
+Female,Child antibacterial use ,7-9 months,85 (69.1%),87 (73.7%),76 (66.1%),"1.04 (0.96, 1.13)","0.97 (0.90, 1.04)","*1.10 (1.02, 1.19)"
+Female,Child beta-lactam use ,1-3 months,74 (60.2%),69 (58.5%),68 (59.1%),"1.07 (0.97, 1.17)","1.05 (0.95, 1.16)","1.03 (0.93, 1.14)"
+Female,Child beta-lactam use ,4-6 months,92 (74.8%),77 (65.3%),85 (73.9%),"1.04 (0.97, 1.11)","*1.19 (1.10, 1.29)","*0.82 (0.76, 0.89)"
+Female,Child beta-lactam use ,7-9 months,79 (64.2%),86 (72.9%),71 (61.7%),"1.04 (0.95, 1.13)","*0.91 (0.85, 0.99)","*1.17 (1.08, 1.28)"
+Female,Child fluoroquinolone use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child fluoroquinolone use ,4-6 months,0 (0.0%),1 (0.8%),1 (0.9%),NA,NA,NA
+Female,Child fluoroquinolone use ,7-9 months,0 (0.0%),3 (2.5%),1 (0.9%),NA,NA,NA
+Female,Child sulfonamide use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child sulfonamide use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child sulfonamide use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Female,Child other antibacterial use ,1-3 months,0 (0.0%),2 (1.7%),2 (1.7%),NA,NA,NA
+Female,Child other antibacterial use ,4-6 months,1 (0.8%),1 (0.8%),2 (1.7%),NA,NA,NA
+Female,Child other antibacterial use ,7-9 months,0 (0.0%),0 (0.0%),3 (2.6%),NA,NA,NA
+Male,Any uncomplicated malaria during pregnancy,,5 (4.3%),6 (4.2%),34 (24.6%),"*0.17 (0.11, 0.26)",NA,"*0.15 (0.10, 0.21)"
+Male,Any complicated malaria during pregnancy,,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Any parasitemia during pregnancy,,97 (84.3%),121 (84.6%),126 (91.3%),"*0.90 (0.86, 0.94)","0.98 (0.93, 1.03)","*0.93 (0.89, 0.96)"
+Male,Any placental malaria,,57 (51.8%),62 (44.6%),96 (72.7%),"*0.72 (0.66, 0.78)","*1.19 (1.07, 1.33)","*0.63 (0.57, 0.69)"
+Male,Past placental malaria,,56 (50.9%),62 (44.6%),95 (72.0%),"*0.72 (0.66, 0.78)","*1.18 (1.06, 1.32)","*0.64 (0.58, 0.70)"
+Male,Active placental malaria,,3 (2.7%),2 (1.4%),15 (11.4%),NA,NA,NA
+Male,High-grade past placental malaria,,0 (0.0%),0 (0.0%),17 (17.9%),NA,NA,NA
+Male,Any anemia during pregnancy,,72 (62.6%),67 (46.9%),94 (68.1%),"0.93 (0.86, 1.00)","*1.30 (1.17, 1.44)","*0.71 (0.65, 0.78)"
+Male,Any severe anemia during pregnancy,,4 (3.5%),1 (0.7%),2 (1.4%),NA,NA,NA
+Male,Azithromycin use during pregnancy,,2 (1.7%),2 (1.4%),0 (0.0%),NA,NA,NA
+Male,Tetracycline use during pregnancy,,1 (0.9%),0 (0.0%),2 (1.4%),NA,NA,NA
+Male,Doxycycline use during pregnancy,,0 (0.0%),0 (0.0%),1 (0.7%),NA,NA,NA
+Male,Metronidazole use during pregnancy,,32 (27.8%),51 (35.7%),54 (39.1%),"*0.72 (0.62, 0.85)","*0.80 (0.67, 0.95)","0.96 (0.83, 1.11)"
+Male,Ferrous use during pregnancy,,115 (100.0%),143 (100.0%),138 (100.0%),"1.00 (1.00, 1.00)","1.00 (1.00, 1.00)","1.00 (1.00, 1.00)"
+Male,Below median gestational weight gain per week,,65 (57.5%),76 (54.3%),59 (43.1%),"*1.25 (1.12, 1.40)","0.99 (0.90, 1.09)","*1.22 (1.09, 1.37)"
+Male,Preterm birth,,2 (1.7%),7 (4.9%),4 (2.9%),NA,NA,NA
+Male,Low birth weight,,6 (5.2%),8 (5.6%),5 (3.6%),NA,NA,NA
+Male,Small for gestational age,,29 (25.2%),34 (23.8%),32 (23.2%),"*1.22 (1.00, 1.49)","1.17 (0.95, 1.44)","1.13 (0.93, 1.38)"
+Male,Child uncomplicated malaria ,1-3 months,16 (13.9%),14 (9.8%),11 (8.0%),"*1.51 (1.10, 2.06)","1.04 (0.76, 1.44)","1.31 (0.91, 1.90)"
+Male,Child uncomplicated malaria ,4-6 months,20 (17.4%),26 (18.2%),25 (18.1%),"0.92 (0.73, 1.16)","0.97 (0.76, 1.24)","0.99 (0.80, 1.23)"
+Male,Child uncomplicated malaria ,7-9 months,20 (17.4%),31 (21.7%),24 (17.4%),"1.11 (0.88, 1.40)","0.83 (0.65, 1.04)","1.20 (0.97, 1.47)"
+Male,Child complicated malaria ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child complicated malaria ,4-6 months,1 (0.9%),1 (0.7%),1 (0.7%),NA,NA,NA
+Male,Child complicated malaria ,7-9 months,1 (0.9%),0 (0.0%),1 (0.7%),NA,NA,NA
+Male,Child any parasitemia ,1-3 months,25 (21.7%),33 (23.1%),30 (21.7%),"0.91 (0.74, 1.12)","0.90 (0.73, 1.12)","1.05 (0.87, 1.28)"
+Male,Child any parasitemia ,4-6 months,45 (39.1%),47 (32.9%),52 (37.7%),"0.99 (0.87, 1.13)","*1.24 (1.07, 1.43)","*0.87 (0.75, 1.00)"
+Male,Child any parasitemia ,7-9 months,37 (32.2%),58 (40.6%),51 (37.0%),"0.90 (0.78, 1.04)","0.89 (0.77, 1.03)","1.02 (0.89, 1.16)"
+Male,Child anemia ,2 months,41 (60.3%),63 (67.7%),58 (62.4%),"1.03 (0.92, 1.15)","*0.88 (0.79, 0.98)","*1.11 (1.01, 1.23)"
+Male,Child anemia ,6 months,50 (73.5%),68 (73.1%),66 (71.0%),"*1.09 (1.00, 1.19)","1.05 (0.97, 1.14)","1.01 (0.93, 1.10)"
+Male,Child anemia ,13 months,53 (77.9%),75 (80.6%),72 (77.4%),"1.06 (0.99, 1.15)","1.00 (0.93, 1.07)","1.02 (0.96, 1.09)"
+Male,Child severe anemia ,2 months,0 (0.0%),4 (4.3%),1 (1.1%),NA,NA,NA
+Male,Child severe anemia ,6 months,4 (5.9%),7 (7.5%),0 (0.0%),NA,NA,NA
+Male,Child severe anemia ,13 months,2 (2.9%),7 (7.5%),4 (4.3%),NA,NA,NA
+Male,Child antimalarial use ,1-3 months,15 (13.3%),15 (10.8%),12 (8.7%),"1.25 (0.93, 1.69)","0.91 (0.65, 1.25)","1.34 (0.94, 1.92)"
+Male,Child antimalarial use ,4-6 months,21 (18.6%),28 (20.1%),25 (18.1%),"0.98 (0.78, 1.23)","0.95 (0.75, 1.20)","1.10 (0.89, 1.36)"
+Male,Child antimalarial use ,7-9 months,21 (18.6%),32 (23.0%),25 (18.1%),"1.17 (0.93, 1.47)","0.83 (0.66, 1.04)","1.22 (1.00, 1.50)"
+Male,Child antiparasitic use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child antiparasitic use ,4-6 months,0 (0.0%),0 (0.0%),1 (0.7%),NA,NA,NA
+Male,Child antiparasitic use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child antiviral use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child antiviral use ,4-6 months,0 (0.0%),0 (0.0%),1 (0.7%),NA,NA,NA
+Male,Child antiviral use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child antibacterial use ,1-3 months,72 (63.7%),76 (54.7%),83 (60.1%),"1.06 (0.97, 1.15)","*1.13 (1.03, 1.24)","0.92 (0.83, 1.01)"
+Male,Child antibacterial use ,4-6 months,88 (77.9%),106 (76.3%),106 (76.8%),"1.02 (0.96, 1.09)","1.04 (0.97, 1.11)","1.01 (0.95, 1.07)"
+Male,Child antibacterial use ,7-9 months,81 (71.7%),97 (69.8%),97 (70.3%),"1.02 (0.95, 1.10)","1.02 (0.95, 1.10)","1.00 (0.93, 1.07)"
+Male,Child beta-lactam use ,1-3 months,69 (61.1%),72 (51.8%),80 (58.0%),"1.05 (0.95, 1.15)","*1.13 (1.02, 1.24)","*0.90 (0.82, 0.99)"
+Male,Child beta-lactam use ,4-6 months,82 (72.6%),104 (74.8%),103 (74.6%),"0.98 (0.92, 1.05)","1.00 (0.93, 1.07)","1.01 (0.95, 1.08)"
+Male,Child beta-lactam use ,7-9 months,75 (66.4%),91 (65.5%),91 (65.9%),"1.01 (0.94, 1.10)","1.02 (0.94, 1.11)","0.99 (0.92, 1.07)"
+Male,Child fluoroquinolone use ,1-3 months,0 (0.0%),0 (0.0%),2 (1.4%),NA,NA,NA
+Male,Child fluoroquinolone use ,4-6 months,0 (0.0%),1 (0.7%),0 (0.0%),NA,NA,NA
+Male,Child fluoroquinolone use ,7-9 months,0 (0.0%),0 (0.0%),1 (0.7%),NA,NA,NA
+Male,Child sulfonamide use ,1-3 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child sulfonamide use ,4-6 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child sulfonamide use ,7-9 months,0 (0.0%),0 (0.0%),0 (0.0%),NA,NA,NA
+Male,Child other antibacterial use ,1-3 months,1 (0.9%),1 (0.7%),1 (0.7%),NA,NA,NA
+Male,Child other antibacterial use ,4-6 months,1 (0.9%),6 (4.3%),10 (7.2%),NA,NA,NA
+Male,Child other antibacterial use ,7-9 months,1 (0.9%),4 (2.9%),6 (4.3%),NA,NA,NA

@@ -1,0 +1,96 @@
+---
+title: "Main Tables"
+output:
+  word_document: default
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(knitr)
+library(flextable)
+library(tidyverse)
+library(here)
+```
+
+## Table 1
+
+```{r}
+table1 = read.csv(here("tables", "main", "Table1.csv")) %>% 
+  mutate(across(c("DP.SP", "DP", "SP"), ~if_else(is.na(.), "0 (0%)", .)))
+table1_labels = table1 %>% 
+  rename("Variable" = "variable", 
+         " " = "value", 
+         "DP+SP" = "DP.SP") %>% 
+  colnames()
+
+table1 %>% 
+  flextable() %>% 
+  merge_v(j = ~ variable) %>% 
+  merge_h_range(i =  ~ is.na(value), 
+                j1 = "variable", j2 = "value") %>% 
+  width(width = 1.5) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  delete_part(part = "header") %>%
+  add_body_row(
+    values = table1_labels,
+    top = TRUE
+  ) %>%
+  hline_top(part = "body")
+  
+```
+
+\newpage
+## Table 2
+
+```{r}
+all_total_and_indirect_effects = read_csv(here("tables", "main", "Table2.csv")) %>% 
+  mutate(outcome = if_else(outcome == "wlz", "Weight-for-Length Z-Scores", "Length-for-Age Z-Scores")) %>% 
+  filter(iie_direction != "All")
+  
+table2_labels = all_total_and_indirect_effects %>% 
+  rename(" " = contrast,
+         "Age Group" = age,
+         "Total Effect (95% CI)" = total,
+         "Indirect Effect (95% CI)" = indirect,
+         "Anticipated Direction of Indirect Effect" = iie_direction,
+         "Mediators Contributing to Indirect Effect" = mediator) %>% 
+  select(-outcome) %>% 
+  colnames()
+
+all_total_and_indirect_effects %>% 
+  as_grouped_data(groups = c("outcome")) %>% 
+  as_flextable() %>% 
+  merge_v(j = ~ contrast + age + total) %>% 
+  width(width = 1.5) %>% 
+  border_inner() %>% 
+  border_outer() %>% 
+  delete_part(part = "header") %>%
+  add_body_row(
+    values = table2_labels,
+    top = TRUE
+  ) %>%
+  hline_top(part = "body")
+
+```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

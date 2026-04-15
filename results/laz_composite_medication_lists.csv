@@ -1,0 +1,55 @@
+out,contrast,group,age,med_list
+laz,DP vs SP,Overall,1-3 months,"High-grade past placental malaria, Below median gestational weight gain per week, Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,Overall,4-6 months,"Below median gestational weight gain per week, Low birth weight, Small for gestational age"
+laz,DP vs SP,Overall,7-9 months,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,Overall,10-12 months,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,Female,4-6 months,Below median gestational weight gain per week
+laz,DP vs SP,Female,7-9 months,Child antimalarial use (4-6 months)
+laz,DP vs SP,Female,10-12 months,"Child anemia (2 months), Child any parasitemia (4-6 months)"
+laz,DP vs SP,Male,1-3 months,"Below median gestational weight gain per week, Small for gestational age"
+laz,DP vs SP,Male,4-6 months,Small for gestational age
+laz,DP vs SP,Male,10-12 months,Small for gestational age
+laz,DP vs SP,Primigravida,1-3 months,Small for gestational age
+laz,DP vs SP,Primigravida,4-6 months,"Child beta-lactam use (1-3 months), Below median gestational weight gain per week, Small for gestational age"
+laz,DP vs SP,Primigravida,7-9 months,"Any parasitemia during pregnancy, Metronidazole use during pregnancy"
+laz,DP vs SP,Primigravida,10-12 months,"Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,Multigravida,1-3 months,"Below median gestational weight gain per week, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP vs SP,Multigravida,4-6 months,Small for gestational age
+laz,DP vs SP,Multigravida,7-9 months,Small for gestational age
+laz,DP vs SP,Multigravida,10-12 months,Small for gestational age
+laz,DP+SP vs DP,Overall,1-3 months,"Below median gestational weight gain per week, Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,Overall,4-6 months,"Below median gestational weight gain per week, Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,Overall,7-9 months,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,Overall,10-12 months,"Preterm birth, Low birth weight, Small for gestational age"
+laz,DP+SP vs DP,Female,1-3 months,Small for gestational age
+laz,DP+SP vs DP,Female,4-6 months,"Below median gestational weight gain per week, Small for gestational age"
+laz,DP+SP vs DP,Female,7-9 months,"Child antimalarial use (4-6 months), Child uncomplicated malaria (4-6 months), Small for gestational age"
+laz,DP+SP vs DP,Female,10-12 months,Small for gestational age
+laz,DP+SP vs DP,Male,1-3 months,"Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs DP,Male,4-6 months,Small for gestational age
+laz,DP+SP vs DP,Male,10-12 months,Small for gestational age
+laz,DP+SP vs DP,Primigravida,4-6 months,"Child beta-lactam use (1-3 months), Below median gestational weight gain per week"
+laz,DP+SP vs DP,Primigravida,7-9 months,Child antibacterial use (4-6 months)
+laz,DP+SP vs DP,Multigravida,1-3 months,"Below median gestational weight gain per week, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs DP,Multigravida,4-6 months,Small for gestational age
+laz,DP+SP vs DP,Multigravida,7-9 months,Small for gestational age
+laz,DP+SP vs DP,Multigravida,10-12 months,Small for gestational age
+laz,DP+SP vs SP,Overall,1-3 months,"High-grade past placental malaria, Below median gestational weight gain per week, Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,Overall,4-6 months,"Below median gestational weight gain per week, Low birth weight, Small for gestational age"
+laz,DP+SP vs SP,Overall,7-9 months,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,Overall,10-12 months,"Low birth weight, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,Female,1-3 months,Small for gestational age
+laz,DP+SP vs SP,Female,4-6 months,"Below median gestational weight gain per week, Small for gestational age"
+laz,DP+SP vs SP,Female,7-9 months,"Child antimalarial use (4-6 months), Child uncomplicated malaria (4-6 months), Small for gestational age"
+laz,DP+SP vs SP,Female,10-12 months,"Child any parasitemia (4-6 months), Small for gestational age"
+laz,DP+SP vs SP,Male,1-3 months,"Below median gestational weight gain per week, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,Male,4-6 months,Small for gestational age
+laz,DP+SP vs SP,Male,10-12 months,Small for gestational age
+laz,DP+SP vs SP,Primigravida,1-3 months,Small for gestational age
+laz,DP+SP vs SP,Primigravida,4-6 months,"Child beta-lactam use (1-3 months), Small for gestational age"
+laz,DP+SP vs SP,Primigravida,7-9 months,Any parasitemia during pregnancy
+laz,DP+SP vs SP,Primigravida,10-12 months,Small for gestational age
+laz,DP+SP vs SP,Multigravida,1-3 months,"Below median gestational weight gain per week, Small for gestational age, Metronidazole use during pregnancy"
+laz,DP+SP vs SP,Multigravida,4-6 months,Small for gestational age
+laz,DP+SP vs SP,Multigravida,7-9 months,Small for gestational age
+laz,DP+SP vs SP,Multigravida,10-12 months,Small for gestational age
